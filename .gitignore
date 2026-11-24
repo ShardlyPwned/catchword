@@ -1,0 +1,10 @@
+/target
+/index
+/sources
+/data
+/benchmarks
+/tools/tantivy_bench/target
+.playwright-cli/
+__pycache__/
+*.bin
+*.log
