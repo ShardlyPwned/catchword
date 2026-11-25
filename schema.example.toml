@@ -1,0 +1,34 @@
+[index]
+name = "documents"
+default_text_fields = ["title"]
+display_fields = ["title", "url", "category"]
+
+[[fields]]
+name = "id"
+type = "exact"
+normalizer = "lower"
+
+[[fields]]
+name = "title"
+type = "text"
+normalizer = "ascii_fold"
+
+[[fields]]
+name = "body"
+type = "trigram"
+normalizer = "ascii_fold"
+
+[[fields]]
+name = "url"
+type = "exact"
+normalizer = "lower"
+
+[[fields]]
+name = "category"
+type = "exact"
+normalizer = "lower"
+
+[[fields]]
+name = "published"
+type = "exact"
+normalizer = "date"
