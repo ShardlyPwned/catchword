@@ -1,0 +1,82 @@
+{
+  "dataset": "enwiki",
+  "dump": [
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream1.xml-p1p41242.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream2.xml-p41243p151573.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream3.xml-p151574p311329.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream4.xml-p311330p558391.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream5.xml-p558392p958045.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream6.xml-p958046p1483661.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream7.xml-p1483662p2134111.bz2",
+    "https://dumps.wikimedia.org/enwiki/latest/enwiki-latest-pages-articles-multistream8.xml-p2134112p2936260.bz2"
+  ],
+  "streamed": false,
+  "max_pages": 1000000,
+  "reused_index": true,
+  "pages_indexed": 1000000,
+  "pages_sampled": 300,
+  "limit": 10,
+  "convert_s": 2205.27,
+  "ingest_s": 37.44,
+  "ingest_peak_rss_mb": 153.9,
+  "build_s": 57.89,
+  "build_peak_rss_mb": 248.5,
+  "index_bytes": 915879536,
+  "index_mb": 915.9,
+  "records_bytes": 2080942606,
+  "records_mb": 2080.9,
+  "server_rss_mb": 46.0,
+  "server_peak_rss_mb": 50.0,
+  "hardware": {
+    "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+    "cores": 12,
+    "ram_total_mb": 32001.5,
+    "platform": "Linux-7.3.8-200.fc44.x86_64-x86_64-with-glibc2.43"
+  },
+  "disk": {
+    "work_free_gb_before": 2115.1,
+    "work_free_gb_after": 2115.1
+  },
+  "load_avg": [
+    2.53,
+    3.82,
+    4.13
+  ],
+  "queries": {
+    "exact_id": {
+      "n": 50,
+      "p50_ms": 0.374,
+      "p95_ms": 0.447,
+      "p99_ms": 0.496,
+      "mean_ms": 0.383
+    },
+    "exact_url": {
+      "n": 50,
+      "p50_ms": 0.383,
+      "p95_ms": 0.45,
+      "p99_ms": 0.612,
+      "mean_ms": 0.393
+    },
+    "prefix": {
+      "n": 41,
+      "p50_ms": 0.758,
+      "p95_ms": 2.431,
+      "p99_ms": 3.336,
+      "mean_ms": 1.104
+    },
+    "substring": {
+      "n": 41,
+      "p50_ms": 0.975,
+      "p95_ms": 2.904,
+      "p99_ms": 3.45,
+      "mean_ms": 1.222
+    },
+    "title": {
+      "n": 50,
+      "p50_ms": 0.402,
+      "p95_ms": 2.55,
+      "p99_ms": 2.678,
+      "mean_ms": 0.757
+    }
+  }
+}
